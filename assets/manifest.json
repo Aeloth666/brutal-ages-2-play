@@ -61,8 +61,8 @@
             "stone-units"
           ],
           "src": [
-            "stone/stone-units.webp.json",
-            "stone/stone-units.png.json"
+            "stone/stone-units-0.webp.json",
+            "stone/stone-units-0.png.json"
           ],
           "data": {
             "tags": {
