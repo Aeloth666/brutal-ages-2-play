@@ -5,6 +5,26 @@
       "assets": []
     },
     {
+      "name": "medieval",
+      "assets": [
+        {
+          "alias": [
+            "medieval/medieval-units",
+            "medieval-units"
+          ],
+          "src": [
+            "medieval/medieval-units-0.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "stone",
       "assets": [
         {
