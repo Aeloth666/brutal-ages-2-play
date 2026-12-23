@@ -9,6 +9,36 @@
       "assets": [
         {
           "alias": [
+            "medieval/medieval-bases",
+            "medieval-bases"
+          ],
+          "src": [
+            "medieval/medieval-bases.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "medieval/medieval-turrets",
+            "medieval-turrets"
+          ],
+          "src": [
+            "medieval/medieval-turrets.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        },
+        {
+          "alias": [
             "medieval/medieval-units",
             "medieval-units"
           ],
