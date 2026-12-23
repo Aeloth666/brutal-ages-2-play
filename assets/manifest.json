@@ -13,8 +13,7 @@
             "stone-bases"
           ],
           "src": [
-            "stone/stone-bases.webp.json",
-            "stone/stone-bases.png.json"
+            "stone/stone-bases.webp.json"
           ],
           "data": {
             "tags": {
@@ -29,8 +28,7 @@
             "stone-fx"
           ],
           "src": [
-            "stone/stone-fx.webp.json",
-            "stone/stone-fx.png.json"
+            "stone/stone-fx.webp.json"
           ],
           "data": {
             "tags": {
@@ -45,8 +43,7 @@
             "stone-turrets"
           ],
           "src": [
-            "stone/stone-turrets.webp.json",
-            "stone/stone-turrets.png.json"
+            "stone/stone-turrets.webp.json"
           ],
           "data": {
             "tags": {
@@ -61,8 +58,7 @@
             "stone-units"
           ],
           "src": [
-            "stone/stone-units-0.webp.json",
-            "stone/stone-units-0.png.json"
+            "stone/stone-units-0.webp.json"
           ],
           "data": {
             "tags": {

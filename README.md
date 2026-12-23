@@ -23,7 +23,9 @@ Hra se sama pozná, že je na serveru nová verze, a nabídne obnovení. Jde ji 
 - **Kampaň** – 45 misí ve 4 kapitolách, hvězdy za splnění, bonusy dobytých území a **bossové**.
 - **Režimy** – nekonečné přežití s bonusy po bossech, týdenní přežití, denní výzva a výzvy, za které odemkneš **barvy armády**.
 - **🎓 Výuka** – první bitva s průvodcem, za dvě minuty umíš všechno.
-- **Multiplayer** – souboj 1 na 1 přes kód nebo odkaz, odveta, návrat po výpadku spojení.
+- **Multiplayer** – souboj 1 na 1, **2 na 2** i ve dvou proti počítači (také celá kampaň) přes kód nebo odkaz, odveta, návrat po výpadku spojení, diváci.
+- **🏆 Turnaje** – pavouk pro 3 až 8 hráčů, který se vyplňuje sám podle odehraných soubojů.
+- **Velitelství** – zkušenosti a hodnosti, denní a týdenní úkoly, strom dovedností generála, výbava hrdiny a vzhled armády.
 - **🌍 Online** – hodnocení (Elo) a **ligy**, žebříčky soubojů a přežití, cloudová záloha postupu.
 - **👥 Přátelé a klany** – ID hráče, hledání podle přezdívky, žádosti o přátelství, zprávy, klany s pozvánkami a žebříček klanů.
 - **🎬 Záznamy bitev** – posledních 10 bitev se ukládá samo; přehraješ celou bitvu nebo sestřih posledních 90 s.
