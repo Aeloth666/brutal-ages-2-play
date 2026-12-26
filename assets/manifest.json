@@ -55,6 +55,26 @@
       ]
     },
     {
+      "name": "renaissance",
+      "assets": [
+        {
+          "alias": [
+            "renaissance/renaissance-units",
+            "renaissance-units"
+          ],
+          "src": [
+            "renaissance/renaissance-units-0.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "stone",
       "assets": [
         {
