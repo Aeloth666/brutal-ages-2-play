@@ -5,6 +5,41 @@
       "assets": []
     },
     {
+      "name": "future",
+      "assets": [
+        {
+          "alias": [
+            "future/future-bases",
+            "future-bases"
+          ],
+          "src": [
+            "future/future-bases.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "future/future-turrets",
+            "future-turrets"
+          ],
+          "src": [
+            "future/future-turrets.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "medieval",
       "assets": [
         {
