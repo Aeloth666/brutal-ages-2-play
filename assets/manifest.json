@@ -55,6 +55,56 @@
       ]
     },
     {
+      "name": "modern",
+      "assets": [
+        {
+          "alias": [
+            "modern/modern-bases",
+            "modern-bases"
+          ],
+          "src": [
+            "modern/modern-bases.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "modern/modern-turrets",
+            "modern-turrets"
+          ],
+          "src": [
+            "modern/modern-turrets.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "modern/modern-units",
+            "modern-units"
+          ],
+          "src": [
+            "modern/modern-units-0.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
       "name": "renaissance",
       "assets": [
         {
