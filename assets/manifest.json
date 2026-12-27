@@ -59,6 +59,36 @@
       "assets": [
         {
           "alias": [
+            "renaissance/renaissance-bases",
+            "renaissance-bases"
+          ],
+          "src": [
+            "renaissance/renaissance-bases.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "renaissance/renaissance-turrets",
+            "renaissance-turrets"
+          ],
+          "src": [
+            "renaissance/renaissance-turrets.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        },
+        {
+          "alias": [
             "renaissance/renaissance-units",
             "renaissance-units"
           ],
