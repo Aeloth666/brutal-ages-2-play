@@ -36,6 +36,21 @@
               "tps": true
             }
           }
+        },
+        {
+          "alias": [
+            "future/future-units",
+            "future-units"
+          ],
+          "src": [
+            "future/future-units.webp.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
         }
       ]
     },
